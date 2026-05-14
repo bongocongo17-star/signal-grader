@@ -1,0 +1,2 @@
+[console_scripts]
+signal-grader = signal_grader.cli:main
